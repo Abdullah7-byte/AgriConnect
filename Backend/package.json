@@ -1,0 +1,22 @@
+{
+  "scripts": {
+    "start": "node Api.js",
+    "dev": "nodemon Api.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.17.1",
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "jwt-decode": "^4.0.0",
+    "mongoose": "^8.5.4",
+    "multer": "^1.4.5-lts.1",
+    "nodemon": "^3.1.4",
+    "razorpay": "^2.9.6",
+    "react": "^18.3.1",
+    "zod": "^3.23.8"
+  }
+}

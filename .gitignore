@@ -1,0 +1,16 @@
+# Environment files
+.env
+Backend/.env
+Frontend/.env
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# Vite
+dist/
+
+# IDE
+.vscode/
+.DS_Store
